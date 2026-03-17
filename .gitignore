@@ -1,0 +1,49 @@
+# OS files
+
+.DS_Store
+
+Thumbs.db
+
+
+
+# Logs
+
+*.log
+
+
+
+# Node (if added later)
+
+node_modules/
+
+
+
+# Environment files
+
+.env
+
+
+
+# Build / dist
+
+dist/
+
+build/
+
+
+
+# VS Code
+
+.vscode/
+
+
+
+# Mac
+
+.DS_Store
+
+
+
+# Windows
+
+Thumbs.db
