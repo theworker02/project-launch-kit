@@ -19,11 +19,6 @@ A clean and reusable open-source website template for personal brands, tools, pr
 - GitHub Pages ready
 - Clean modern design
 
-## Preview
-[screenshot here]
-
-## Live Demo
-{demo link here}
 
 ## Getting Started
 1. Clone the repo
